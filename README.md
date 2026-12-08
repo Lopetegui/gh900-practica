@@ -5,6 +5,7 @@ Repositorio de práctica para la certificación **GitHub Foundations**.
 ## Progreso
 
 - [x] Día 1: leer  la study  guide y  crear este repo
+- [x] Día 2: Control de versiones y Git vs GitHub. Práctica de rama, commit, merge (fast-forward) y push. El staging area no depende de  la rama. 
 - [ ] Semana 1: Git, GitHub y repositorios
 - [ ] Semana 2: Colaboración, herramientas y proyectos
 - [ ] Semana 3: Seguridad,  comunidad y simulacros

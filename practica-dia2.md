@@ -1,3 +1,2 @@
 ## Práctica día 2
-
-Documento de  prueba
+Día 2 (mar 8): leí la teoría de control de versiones y respondí las 4 preguntas de control (4/4; repasar "historial completo" en Git distribuido y que pull trae cambios remotos). En la práctica creé la rama feature/notas, hice commit, merge fast-forward a main, push y borré la rama. Aprendí que el staging area no pertenece a una rama: un archivo stageado viaja con vos al cambiar de rama, y sin commit el merge no integra nada.
